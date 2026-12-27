@@ -8,7 +8,7 @@ Small, web-ready furniture models and surface textures for showing a home in 3D 
 ## Use
 
 ```
-https://cdn.jsdelivr.net/gh/Bharathshiva24/walkaplan-assets@1.0.0/models/armchair.glb
+https://cdn.jsdelivr.net/gh/Bharathshiva24/walkaplan-assets@main/models/armchair.glb
 ```
 
 ## Licence
